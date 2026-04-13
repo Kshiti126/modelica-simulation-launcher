@@ -1,0 +1,19 @@
+{"format":"Transformational debugger info","version":1,
+"info":{"name":"NonInteractingTanks.TwoConnectedTanks","description":""},
+"variables":{
+"h1":{"comment":"","kind":"state","type":"Real","unit":"","displayUnit":"","source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":4,"lineEnd":4,"colStart":3,"colEnd":19}}},
+"h2":{"comment":"","kind":"state","type":"Real","unit":"","displayUnit":"","source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":5,"lineEnd":5,"colStart":3,"colEnd":19}}},
+"der(h1)":{"comment":"","kind":"derivative","type":"Real","unit":"","displayUnit":"","source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":4,"lineEnd":4,"colStart":3,"colEnd":19}}},
+"der(h2)":{"comment":"","kind":"derivative","type":"Real","unit":"","displayUnit":"","source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":5,"lineEnd":5,"colStart":3,"colEnd":19}}}
+},
+"equations":[{"eqIndex":0,"tag":"dummy"},
+{"eqIndex":1,"section":"initial","tag":"assign","defines":["h1"],"uses":["$START.h1"],"equation":["$START.h1"],"source":{"info":{"file":"","lineStart":0,"lineEnd":0,"colStart":0,"colEnd":0}}},
+{"eqIndex":2,"tag":"alias","equation":[6],"section":"initial"},
+{"eqIndex":3,"section":"initial","tag":"assign","defines":["h2"],"uses":["$START.h2"],"equation":["$START.h2"],"source":{"info":{"file":"","lineStart":0,"lineEnd":0,"colStart":0,"colEnd":0}}},
+{"eqIndex":4,"tag":"alias","equation":[5],"section":"initial"},
+{"eqIndex":5,"section":"regular","tag":"assign","defines":["der(h2)"],"uses":["h2","h1"],"equation":["h1 - h2"],"source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":9,"lineEnd":9,"colStart":3,"colEnd":20}}},
+{"eqIndex":6,"section":"regular","tag":"assign","defines":["der(h1)"],"uses":["h1"],"equation":["-h1"],"source":{"info":{"file":"C:/Users/aasth/OneDrive/Desktop/Modelica/NonInteractingTanks/TwoConnectedTanks.mo","lineStart":8,"lineEnd":8,"colStart":3,"colEnd":16}}}
+],
+"functions":[
+]
+}
